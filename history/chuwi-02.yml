@@ -1,7 +1,7 @@
 url: $CHUWI02_URL/api2/json/nodes/chuwi-02/status
 status: up
 code: 200
-responseTime: 850
-lastUpdated: 2026-12-15T16:21:38.153Z
+responseTime: 696
+lastUpdated: 2026-12-16T10:02:46.888Z
 startTime: 2025-08-28T14:51:11.866Z
 generator: Upptime <https://github.com/upptime/upptime>
